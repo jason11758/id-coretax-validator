@@ -1,0 +1,43 @@
+{
+  "name": "id-coretax-validator",
+  "version": "1.0.0",
+  "description": "Zero-dependency MIT CLI and library to validate Indonesian 16-digit NPWP/NIK, 22-digit NITKU, Excel E+15 scientific-notation corruption, and Coretax DJP XML tags.",
+  "type": "module",
+  "main": "./src/validator.mjs",
+  "bin": {
+    "id-coretax-validator": "./bin/id-coretax-validator.mjs"
+  },
+  "scripts": {
+    "test": "node ./test/validator.test.mjs"
+  },
+  "keywords": [
+    "coretax",
+    "djp",
+    "npwp",
+    "nitku",
+    "nik",
+    "indonesia",
+    "pajak",
+    "efaktur",
+    "xml"
+  ],
+  "author": "BisnisOka <office@bisnisoka.com> (https://bisnisoka.com)",
+  "license": "MIT",
+  "homepage": "https://bisnisoka.com/alat/validasi-npwp16-nitku",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jason11758/id-coretax-validator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jason11758/id-coretax-validator/issues"
+  }
+}
